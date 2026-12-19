@@ -218,7 +218,7 @@ export function ItemsSection({ order, offerVisible }: Props) {
             <p className="text-sm font-semibold text-muted">Итого по заявке</p>
             <p className="mt-1 text-lg font-semibold text-muted">Появится после подбора товаров</p>
             <p className="mt-2 max-w-prose text-sm">
-              Пока ни одна позиция не оценена, поэтому суммы нет. Мы не показываем 0 ₽, чтобы не вводить в заблуждение.
+              Пока ни одна позиция не оценена, поэтому суммы нет. Мы не показываем нулевую сумму, чтобы не вводить в заблуждение.
             </p>
           </>
         )}
