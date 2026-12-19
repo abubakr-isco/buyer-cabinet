@@ -21,11 +21,14 @@ export function InvoiceCard({ invoice, available, pricedCount }: Props) {
         Учебный счёт — не для оплаты
       </p>
 
+      <p className="mt-3 text-sm text-muted">
+        Номер счёта: <span className="tnum font-semibold text-ink">{invoice.number}</span>
+      </p>
+
       {available ? (
         <>
-          <p className="mt-3 text-sm">
-            Счёт <span className="tnum font-semibold">{invoice.number}</span> сформирован по {pricedCount}{"\u00a0"}
-            подобранным позициям.
+          <p className="mt-2 text-sm">
+            Счёт сформирован по {pricedCount}{"\u00a0"}подобранным позициям.
           </p>
           {/* Обычная ссылка с атрибутом download: работает без JS и в статическом экспорте */}
           <a
@@ -39,7 +42,7 @@ export function InvoiceCard({ invoice, available, pricedCount }: Props) {
         </>
       ) : (
         <>
-          <p className="mt-3 text-sm">
+          <p className="mt-2 text-sm">
             Счёт появится после того, как вы подтвердите предложение и мы его выставим.
           </p>
           <button
